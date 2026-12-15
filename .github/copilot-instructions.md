@@ -1,0 +1,1 @@
+Follow the shared project rules in [AGENTS.md](../AGENTS.md). For visual work, read [docs/DESIGN-SYSTEM.md](../docs/DESIGN-SYSTEM.md). For setup, read [docs/TOOLING.md](../docs/TOOLING.md). Keep the project free/open-source by default, preserve user changes, build responsively, and report tests honestly.
